@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title description">
+  <title id="title">ワイヤレススピーカー</title>
+  <desc id="description">明るい水色の背景に置かれたクリーム色の丸いスピーカーのイラスト</desc>
+  <rect width="640" height="480" fill="#e8f1f0"/>
+  <ellipse cx="320" cy="401" rx="148" ry="22" fill="#cadbd9"/>
+  <rect x="184" y="107" width="272" height="292" rx="62" fill="#fffaf1" stroke="#5c625d" stroke-width="10"/>
+  <circle cx="320" cy="254" r="96" fill="#d9d6cb" stroke="#5c625d" stroke-width="8"/>
+  <circle cx="320" cy="254" r="55" fill="#aab7b3"/>
+  <circle cx="320" cy="254" r="17" fill="#5c625d"/>
+  <circle cx="389" cy="148" r="8" fill="#d37a5f"/>
+</svg>

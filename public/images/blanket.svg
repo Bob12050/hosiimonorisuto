@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title description">
+  <title id="title">ウールのブランケット</title>
+  <desc id="description">木の椅子に掛けられた赤茶色のブランケットのイラスト</desc>
+  <rect width="640" height="480" fill="#eef1e8"/>
+  <path d="M190 376l51-249h154l54 249" fill="none" stroke="#786959" stroke-width="18" stroke-linecap="round"/>
+  <path d="M218 153h211v60H218z" fill="#b6785e"/>
+  <path d="M243 177h176l31 222H217z" fill="#c98668"/>
+  <path d="M255 207h151M249 248h165M241 289h178M235 330h190" stroke="#f1d3bf" stroke-width="9" opacity=".75"/>
+  <path d="M221 399l-8 27m38-27-5 30m166-30 8 27m-39-27 5 30" stroke="#c98668" stroke-width="8" stroke-linecap="round"/>
+</svg>

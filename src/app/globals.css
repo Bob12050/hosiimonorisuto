@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf7f2;
+  --foreground: #403830;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--background);
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top right, rgba(231, 211, 194, 0.24), transparent 34rem),
+    var(--background);
+  color: var(--foreground);
+  font-family:
+    "Hiragino Sans", "Yu Gothic UI", "Yu Gothic", "Meiryo", system-ui,
+    sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+select {
+  cursor: pointer;
+}
+
+::selection {
+  background: #efd8cf;
+  color: #5d2f22;
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title description">
+  <title id="title">LEDランタン</title>
+  <desc id="description">深い緑色の背景で暖かく光るランタンのイラスト</desc>
+  <rect width="640" height="480" fill="#dae6dc"/>
+  <ellipse cx="320" cy="412" rx="137" ry="21" fill="#bacabb"/>
+  <path d="M245 175c0-90 150-90 150 0" fill="none" stroke="#4f6555" stroke-width="17" stroke-linecap="round"/>
+  <rect x="219" y="169" width="202" height="55" rx="21" fill="#4f6555"/>
+  <path d="M251 220h138l21 143H230z" fill="#ffe1a3" stroke="#4f6555" stroke-width="10"/>
+  <path d="M278 229l-18 125m102-125 18 125" stroke="#fff5cf" stroke-width="11" opacity=".8"/>
+  <rect x="211" y="355" width="218" height="56" rx="22" fill="#4f6555"/>
+  <circle cx="320" cy="383" r="10" fill="#efb54f"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title description">
+  <title id="title">白い電気ケトル</title>
+  <desc id="description">温かいベージュ色の背景に置かれた白い電気ケトルのイラスト</desc>
+  <rect width="640" height="480" fill="#f5ede1"/>
+  <ellipse cx="316" cy="405" rx="176" ry="24" fill="#dccfbd"/>
+  <path d="M229 142h173l-19 219c-2 25-24 44-49 44h-43c-25 0-47-19-49-44z" fill="#fffdf9" stroke="#62584d" stroke-width="10"/>
+  <path d="M399 177c88-18 100 33 79 65-18 28-49 41-86 50" fill="none" stroke="#62584d" stroke-width="18" stroke-linecap="round"/>
+  <path d="M234 174l-83 26 87 35" fill="#fffdf9" stroke="#62584d" stroke-width="10" stroke-linejoin="round"/>
+  <rect x="249" y="112" width="136" height="39" rx="18" fill="#a9674f"/>
+  <circle cx="312" cy="324" r="9" fill="#d37a5f"/>
+</svg>
